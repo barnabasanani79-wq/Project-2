@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c2e">
+  <title>Contact — Folio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="info.css">
+  <script src="contact.js" defer></script>
+</head>
+<body class="info-page">
+  <header class="info-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>folio<span class="brand-dot">.</span></span></a>
+    <nav class="info-nav" aria-label="Site navigation">
+      <a href="index.html">Dashboard</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main class="info-main">
+    <section class="contact-heading">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Contact Folio</h1>
+      <p class="info-lead">Have a question, suggestion or issue? Prepare a message using the form below.</p>
+    </section>
+    <div class="contact-layout">
+      <section class="card contact-form-card">
+        <h2>Write a message</h2>
+        <p class="muted">Your email app will open with the draft ready to send.</p>
+        <form id="contactForm">
+          <label class="field">Your name<input name="name" autocomplete="name" maxlength="100" required placeholder="Enter your name"></label>
+          <label class="field">Your email<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com"></label>
+          <label class="field">Topic<select name="topic"><option>General question</option><option>Feedback</option><option>Report an issue</option><option>Privacy question</option></select></label>
+          <label class="field">Message<textarea name="message" rows="6" maxlength="5000" required placeholder="How can we help?"></textarea></label>
+          <div class="contact-actions"><button class="primary" type="submit">Open email draft <span aria-hidden="true">→</span></button><button class="secondary" id="copyMessage" type="button">Copy message</button></div>
+          <p id="contactStatus" class="contact-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <aside class="contact-aside">
+        <section class="card info-card"><span class="info-number">✉</span><h3>Before you send</h3><p>Leave out bank account numbers, passwords and other sensitive financial information.</p></section>
+        <section class="card info-card"><span class="info-number">✦</span><h3>About the workspace</h3><p>Learn how Folio helps with budgeting and what its planning tools can do.</p><a class="text-button" href="about.html">Visit About <span aria-hidden="true">→</span></a></section>
+      </aside>
+    </div>
+  </main>
+  <footer class="info-footer"><span>Folio · Money workspace</span><nav aria-label="Footer navigation"><a href="index.html">Dashboard</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></footer>
+</body>
+</html>
